@@ -11,7 +11,7 @@ body:
         Issues are public, so **leave out anything private**. Please stick to what's wrong with the plugin, not the
         person who made it. If you think a plugin is harmful, turn it off in
         Settings → Plugins first. If it gets around RefDeck's own protections,
-        [report that privately](https://github.com/sylumer/refdeck-issues/security/advisories/new) instead.
+        [report that privately](https://github.com/sylumer/refdeck-support/security/advisories/new) instead.
   - type: input
     id: listing
     attributes:
