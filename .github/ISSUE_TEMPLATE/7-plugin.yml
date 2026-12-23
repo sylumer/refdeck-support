@@ -1,0 +1,59 @@
+name: Report a plugin
+description: A problem with a plugin on RefDeck's Community pages.
+labels: [community, plugin]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For a fault or a mistake, it's usually quickest to tell the author on their own GitHub page. Use this form if
+        that hasn't worked, or if the plugin shouldn't be listed.
+
+        Issues are public, so **leave out anything private**. Please stick to what's wrong with the plugin, not the
+        person who made it. If you think a plugin is harmful, turn it off in
+        Settings → Plugins first. If it gets around RefDeck's own protections,
+        [report that privately](https://github.com/sylumer/refdeck-issues/security/advisories/new) instead.
+  - type: input
+    id: listing
+    attributes:
+      label: Listing
+      description: >-
+        Open it on the Community pages, choose View on GitHub, and paste the address.
+      placeholder: https://github.com/someone/their-plugin
+    validations:
+      required: true
+  - type: dropdown
+    id: reason
+    attributes:
+      label: What's the problem?
+      multiple: true
+      options:
+        - "Harmful, or does something it doesn't mention"
+        - "Doesn't install or doesn't work"
+        - "Causes problems in other cards or plugins"
+        - "Copies someone else's work, or has the wrong licence"
+        - "Offensive or illegal content"
+        - "The listing is wrong or misleading"
+        - "Something else"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: >-
+        What it did, and what you expected. If you found something in its code, give the file and line.
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: RefDeck and macOS versions
+      description: Only if it doesn't work. RefDeck's is in Settings → About, and macOS's is in Apple menu → About This Mac.
+  - type: dropdown
+    id: author
+    attributes:
+      label: Have you told the author?
+      options:
+        - "Yes"
+        - "No"
+        - I am the author

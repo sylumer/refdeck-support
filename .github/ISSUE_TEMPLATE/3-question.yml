@@ -1,0 +1,26 @@
+name: Ask a question
+description: How to do something in RefDeck, or how something works.
+labels: [question]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The [documentation](https://refdeck.thoughtasylum.com/docs/) and
+        [FAQ](https://refdeck.thoughtasylum.com/docs/faq/) may already have the answer. Issues are public, so **leave
+        out anything private**.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: What you're trying to do, and where you got stuck.
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What you've tried or read
+  - type: input
+    id: refdeck
+    attributes:
+      label: RefDeck version
+      description: If it matters. In RefDeck, choose Settings → About.

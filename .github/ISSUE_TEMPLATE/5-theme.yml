@@ -1,0 +1,56 @@
+name: Report a theme
+description: A problem with a theme on RefDeck's Community pages.
+labels: [community, theme]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For a fault or a mistake, it's usually quickest to tell the author on their own GitHub page. Use this form if
+        that hasn't worked, or if the theme shouldn't be listed.
+
+        Issues are public, so **leave out anything private**. Please stick to what's wrong with the theme, not the
+        person who made it.
+  - type: input
+    id: listing
+    attributes:
+      label: Listing
+      description: >-
+        Open it on the Community pages, choose View on GitHub, and paste the address.
+      placeholder: https://github.com/someone/their-theme
+    validations:
+      required: true
+  - type: dropdown
+    id: reason
+    attributes:
+      label: What's the problem?
+      multiple: true
+      options:
+        - "Doesn't install or doesn't work"
+        - "Hard to read, such as poor contrast"
+        - "Copies someone else's work, or has the wrong licence"
+        - "Offensive or illegal content"
+        - "The listing is wrong or misleading"
+        - "Something else"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: >-
+        What you saw, and where. A screenshot helps for anything about how it looks.
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: RefDeck and macOS versions
+      description: Only if it doesn't work. RefDeck's is in Settings → About, and macOS's is in Apple menu → About This Mac.
+  - type: dropdown
+    id: author
+    attributes:
+      label: Have you told the author?
+      options:
+        - "Yes"
+        - "No"
+        - I am the author

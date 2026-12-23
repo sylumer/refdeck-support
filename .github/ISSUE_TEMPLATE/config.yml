@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Troubleshooting guide
+    url: https://refdeck.thoughtasylum.com/docs/troubleshooting/
+    about: Fixes for common problems. Worth a look before you report a bug.
+  - name: Report a security problem privately
+    url: https://github.com/sylumer/refdeck-issues/security/advisories/new
+    about: For a way around RefDeck's own protections. Please don't use a public issue for this.
