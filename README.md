@@ -4,6 +4,8 @@
 bar. **To find out more, download it or read the guides, go to
 [refdeck.thoughtasylum.com](https://refdeck.thoughtasylum.com).**
 
+RefDeck is Coffeeware: free to use, not open source. See [its licence](https://refdeck.thoughtasylum.com/docs/licensing/).
+
 This repository holds no code. It's here for two things:
 
 - **[Issues](https://github.com/sylumer/refdeck-support/issues):** bug reports, suggestions, questions and corrections.
